@@ -1,4 +1,5 @@
 ----- MY PROFILE -----
+
 Name: Salome
 
 City: Batumi
@@ -10,6 +11,9 @@ Completed lessons: 1
 Student: true
 
 ----------------------
+
 string
+
 number
+
 boolean
